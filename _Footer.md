@@ -1,0 +1,1 @@
+(c)2025 Jester Software Systems Limited. All Rights Reserved.
