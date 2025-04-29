@@ -1,0 +1,10 @@
+# Testing & Debugging
+
+Between the 25/02/2025 - 28/04/2025, I was learning how to do some core stuff inside Python. Trying and mostly failing.
+On the 29th of April 2025, I figured out lists and "for i in range" functions.
+
+Debug I remember 1 (29/04/2025):
+* I set the "i" variable to +1 before the person answered. Therefore, it was always pulling the wrong answer.
+
+Debug 2 (29/04/2025):
+* All points set to the number it's supposed to add/remove.
