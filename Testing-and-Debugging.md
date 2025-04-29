@@ -8,4 +8,4 @@ Debug I remember 1 (29/04/2025):
 
 Debug 2 (29/04/2025):
 * All points set to the number it's supposed to add/remove.
-* * I had the "+" and "=" the wrong way around.
+ * I had the "+" and "=" the wrong way around.
