@@ -7,4 +7,5 @@ Debug I remember 1 (29/04/2025):
 * I set the "i" variable to +1 before the person answered. Therefore, it was always pulling the wrong answer.
 
 Debug 2 (29/04/2025):
-* All points set to the number it's supposed to add/remove. I had the "+" and "=" the wrong way around.
+* All points set to the number it's supposed to add/remove.
+** I had the "+" and "=" the wrong way around.
