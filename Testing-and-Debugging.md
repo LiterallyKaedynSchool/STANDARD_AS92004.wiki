@@ -13,3 +13,4 @@ Debug 2 (29/04/2025):
 Debug 3 (01/05/2025):
 * I am failing to set the "tryagain" to actually loop back to the game.
 * * 
+![image](https://github.com/user-attachments/assets/caff793a-faac-4d98-91b7-599c5c3b3a5c)
