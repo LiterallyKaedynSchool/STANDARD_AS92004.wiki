@@ -25,5 +25,5 @@ Debug 5 (01/05/2025):
 * After trying a fix given to me on [discuss.python.org](https://discuss.python.org/t/unexpected-unboundlocalerror/7060/2) and it seems to have failed.
 * * I fixed it by adding "global {varName}" at the top of the function.
 
-Debug 6 (01/05/2025):
-* At the end, if the user inputs yes or no, it skips to the "else" option. 
+Debug 6 (20/05/2025):
+* Today, I rewrote quite a bit and I had no errors or problems.
